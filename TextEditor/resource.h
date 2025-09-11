@@ -1,0 +1,2 @@
+#define IDD_ABOUTBOX 101
+#define IDOK 102

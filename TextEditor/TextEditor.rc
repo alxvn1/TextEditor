@@ -1,0 +1,12 @@
+#include "windows.h"
+#include "resource.h"
+
+// Диалог "О программе"
+IDD_ABOUT DIALOGEX 0, 0, 200, 100
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "О программе"
+FONT 8, "MS Sans Serif"
+BEGIN
+    LTEXT           "Текстовый редактор\nВерсия 1.0\nЛабораторная работа 1", -1, 10, 10, 180, 50
+    DEFPUSHBUTTON   "OK", IDOK, 75, 70, 50, 20
+END
